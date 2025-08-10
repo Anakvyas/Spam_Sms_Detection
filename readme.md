@@ -21,7 +21,7 @@ Built with:
 ## 🔧 Features
 
 - Input full **sms text**
-- **TF-IDF vectorizer** + ML model (LinearSVC )
+- **TF-IDF vectorizer** + ML model (Naives Bayes )
 - Streamlit UI for easy prediction
 - Supports saving/loading `.pkl` models
 - Clean UI with catchy subtitle
